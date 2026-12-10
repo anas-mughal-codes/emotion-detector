@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Emotion Detector</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="{{ url_for('static', filename='mywebscript.js') }}"></script>
+</head>
+<body>
+  <div class="container mt-5">
+    <h2>Emotion Detector</h2>
+    <p>Enter a statement below to identify its dominant emotion.</p>
+    <textarea id="textToAnalyze" class="form-control" rows="4" placeholder="Type your statement here"></textarea>
+    <button class="btn btn-primary mt-3" onclick="RunSentimentAnalysis()">Run Emotion Detection</button>
+    <div id="system_response" class="mt-4"></div>
+  </div>
+</body>
+</html>
